@@ -76,7 +76,6 @@ fn test() {
 #[test]
 fn test_generic() {
     let mut q = Queue::<char>::new();
-    &mut q;
     drop(q);
 
     let mut q = Queue::new();
